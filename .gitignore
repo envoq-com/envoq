@@ -1,0 +1,11 @@
+# Files that never belong in this repository.
+# Local Cloudflare tool files and any keys they hold.
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+# Tools and editors.
+node_modules/
+.DS_Store
+Thumbs.db

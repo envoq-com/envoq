@@ -1,0 +1,22 @@
+// Cloudflare settings for this website: static files only, no server code.
+// Everything in ./public is published as it is. Cloudflare reads this file
+// on every build (Workers Builds, linked to this repository).
+//
+// Change nothing here without the site owner's OK: this file decides how
+// and where Cloudflare publishes the site. "name" must stay exactly the
+// same as the Worker's name in Cloudflare: if the two differ, Cloudflare
+// refuses to build.
+{
+  "name": "envoq",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  // An empty block gives each pull request its own preview of the site.
+  "previews": {},
+  // Gives that preview an address on workers.dev. Without one, Cloudflare's
+  // comment on a pull request reads "No Preview URL", and there is nothing
+  // to look at before a change goes live.
+  "preview_urls": true
+}
